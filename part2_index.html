@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Worksheet 7 – Part 2 (Environment)</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #111;
+      color: #ddd;
+      font-family: system-ui, sans-serif;
+    }
+    canvas {
+      width: 100vw;
+      height: 100vh;
+      display: block;
+      cursor: grab;
+    }
+    canvas:active {
+      cursor: grabbing;
+    }
+  </style>
+</head>
+<body>
+  <!-- Fullscreen WebGL canvas -->
+  <canvas id="glcanvas"></canvas>
+
+  <!-- Main script -->
+  <script src="W7_part2_app.js"></script>
+</body>
+</html>
